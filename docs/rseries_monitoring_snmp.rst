@@ -2720,11 +2720,7 @@ drive-thermal-throttle
 | CLEAR   (AlertEffect=0)  | Drive has entered a thermal throttle condition                    |
 +--------------------------+-------------------------------------------------------------------+
 
-65547(.*) drive-thermal-throttle(.*) ASSERT(.*)Drive has entered a thermal throttle condition
-
-
-
-65547(.*) drive-thermal-throttle(.*) Drive’s thermal throttling is more than (.*) percent
+This trap indicates that the appliance's hard drive has experienced a thermal throttle condition. The trap will provide details on the percent of throttling that is occuring.
 
 
 .. code-block:: bash
